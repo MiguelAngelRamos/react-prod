@@ -4,7 +4,7 @@ pipeline {
     environment {
         IMAGE_NAME = 'react-app-frontdev'
         REGISTRY = '192.168.1.28:5000'
-        PROD_SERVER = '192.168.1.34'
+        PROD_SERVER = '192.168.1.38'
         PROD_USER = 'deploy'
         CONTAINER_NAME = 'app-production'
     }
